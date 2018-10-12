@@ -11,6 +11,7 @@ Here is a list of the objects that can be found in the song parsed by PyGuitarPR
     * `key`
     * [`tracks`](#track)
 * #### `Track`
+    * `channel.instrument` - Type of instrument (27: 12-strings elec)
     * `is12StringedGuitarTrack`
     * `isSolo`
     * [`measures`](#measure)
