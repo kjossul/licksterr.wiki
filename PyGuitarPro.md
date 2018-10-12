@@ -32,6 +32,7 @@ Here is a list of the objects that can be found in the song parsed by PyGuitarPR
     * `strings` - A list of `GuitarString` objects that have a name, number and value indicating the pitch (?). Classical tuning is:     
 `[(E5, 1, 64), (B4, 2, 59), (G4, 3, 55), (D4, 4, 50), (A3, 5, 45), (E3, 6, 40)]`
 * #### `Measure`
+    * `header.timeSignature` - TODO
     * `marker` - It has a `name` field that indicates a section. It can be `None`.
     * `tempo.value` - Bpm of the song.
     * [`voices`](#voice)
