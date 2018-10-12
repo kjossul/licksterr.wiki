@@ -6,12 +6,19 @@ import guitarpro as gp
 song = gp.parse(filename)
 ```
 ## Song structure
-Here is a list of the objects that can be found in the song parsed by PyGuitarPRo and the various fields that could be useful (this does not intend to be a full guide to PGP, just a reference for the purpose of this project) . The list is ordered by nesting order.
+Here is a list of the objects that can be found in the song parsed by PyGuitarPRo and the various fields that could be useful (this does not intend to be a full guide to PGP, just a reference for the purpose of this project) . The list is ordered by nesting order. TODO / (?) require further investigation or documentation.
 * #### `Song`
+    * `album`
+    * `artist`
+    * `copyright` - Date of publication (?)
     * `key`
+    * `tempo`
+    * `tempoName` - Genre (?)
+    * `title`
     * [`tracks`](#track)
 * #### `Track`
-    * `channel.instrument` - Type of instrument (27: 12-strings elec)
+    * `channel.instrument` - Type of instrument
+        * 27: Clean guitar 
     * `is12StringedGuitarTrack`
     * `isSolo`
     * [`measures`](#measure)
@@ -22,7 +29,8 @@ Here is a list of the objects that can be found in the song parsed by PyGuitarPR
     * `marker` - It has a `name` field that indicates a section. It can be `None`.
     * `tempo.value` - Bpm of the song.
     * [`voices`](#voice)
-* #### `Voice`
+* #### `Voice`    
+    Added in GP5 / 6, for the purpose of this project is just another layer to reach a beat ([?](https://support.guitar-pro.com/hc/en-us/articles/200633461-GP6-How-can-I-type-in-two-notes-played-at-the-same-time-but-with-different-duration-values-))
     * [`beats`](#beat)
 * #### `Beat`
     * `duration` - Duration object (TODO)
