@@ -1,5 +1,5 @@
 # Contents
 
-* [PyGuitarPro API reference](.)
+* [PyGuitarPro API reference](/NonSvizzero/CAGED-finder/wiki/PyGuitarPro)
 
 
