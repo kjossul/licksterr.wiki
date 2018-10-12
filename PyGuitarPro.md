@@ -18,7 +18,13 @@ Here is a list of the objects that can be found in the song parsed by PyGuitarPR
     * [`tracks`](#track)
 * #### `Track`
     * `channel.instrument` - Type of instrument
+        * 24: Nylon string guitar
+        * 25: Steel string guitar 
+        * 26: Jazz Electric guitar
         * 27: Clean guitar 
+        * 28: Muted guitar
+        * 29: Overdrive guitar
+        * 30: Distortion guitar 
     * `is12StringedGuitarTrack`
     * `isSolo`
     * [`measures`](#measure)
