@@ -11,7 +11,7 @@ Here is a list of the objects that can be found in the song parsed by PyGuitarPR
     * `album`
     * `artist`
     * `copyright` - Date of publication (?)
-    * `key`
+    * [`key`](https://pyguitarpro.readthedocs.io/en/stable/_modules/guitarpro/models.html#KeySignature)
     * `tempo`
     * `tempoName` - Genre (?)
     * `title`
