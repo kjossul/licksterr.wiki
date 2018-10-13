@@ -61,5 +61,5 @@ Here is a list of the objects that can be found in the song parsed by PyGuitarPR
     * `vibrato`
 * #### `Chord`
     * `name`
-    * `strings` - `-1` if the string is muted
+    * `strings` - `-1` if the string is not played
     * [`type`](https://pyguitarpro.readthedocs.io/en/stable/pyguitarpro/api.html?highlight=chordtype#guitarpro.models.ChordType)
