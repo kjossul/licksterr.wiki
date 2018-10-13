@@ -5,5 +5,6 @@
 
 # Useful Links
 * [PythonInMusic](https://wiki.python.org/moin/PythonInMusic)
+* [Guitar Diagrams](http://www.discoverguitaronline.com/diagrams/)
 
 
