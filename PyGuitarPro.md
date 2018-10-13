@@ -51,7 +51,7 @@ Here is a list of the objects that can be found in the song parsed by PyGuitarPR
     * `type` - An enum value, possible are `Rest`, `Normal`, `Tie`, `Dead`
     * `value` - Position on the fretboard of the note
 * #### `BeatEffect`
-    * `chord`
+    * [`chord`](#chord)
     * `hasHarmonic`
     * `vibrato`
 * #### `NoteEffect`
@@ -59,3 +59,7 @@ Here is a list of the objects that can be found in the song parsed by PyGuitarPR
     * `hammer`
     * `harmonic`
     * `vibrato`
+* #### `Chord`
+    * `name`
+    * `strings` - -1 if the string is muted
+    * `type`
