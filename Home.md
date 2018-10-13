@@ -4,6 +4,7 @@
 * [Development ideas](/NonSvizzero/CAGED-finder/wiki/Ideas)
 
 # Useful Links
+* [Mingus Docs](http://bspaans.github.io/python-mingus/)
 * [PythonInMusic](https://wiki.python.org/moin/PythonInMusic)
 * [Guitar Diagrams](http://www.discoverguitaronline.com/diagrams/)
 
