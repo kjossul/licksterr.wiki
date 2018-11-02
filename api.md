@@ -1,0 +1,4 @@
+- `/upload` POST
+- `/songs/<id>` GET
+- `/measures/<id>` GET
+- `/beats/<id>` GET
