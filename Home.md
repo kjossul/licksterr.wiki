@@ -1,7 +1,8 @@
 # Contents
 
-* [PyGuitarPro API reference](/NonSvizzero/CAGED-finder/wiki/PyGuitarPro)
-* [Development ideas](/NonSvizzero/CAGED-finder/wiki/Ideas)
+* [Licksterr API](/NonSvizzero/licksterr/wiki/api)
+* [PyGuitarPro API reference](/NonSvizzero/licksterr/wiki/PyGuitarPro)
+* [Development ideas](/NonSvizzero/licksterr/wiki/Ideas)
 
 # Useful Links
 * [Mingus Docs](http://bspaans.github.io/python-mingus/)
